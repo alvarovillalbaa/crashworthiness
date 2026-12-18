@@ -1,0 +1,10 @@
+{
+  "id": "ME-09",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Can a staged absorber reduce maximum transmitted force at equal mass?",
+  "design": "Screen two sequential crush zones with conserved thickness budget and nonlinear resistance against uniform, nominal and minimax designs. Hold out material, angle, thickness error and energy. Retain all stroke exhaustion events. Verify work using independent quadrature.",
+  "primary_metric": "Peak force in kN, required displacement and residual energy beyond available stroke.",
+  "reference": "https://www.nhtsa.gov/crash-simulation-vehicle-models",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
